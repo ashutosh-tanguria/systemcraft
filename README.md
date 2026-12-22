@@ -64,4 +64,6 @@ npm run test:browser
 SYSTEMCRAFT_HARDWARE=1 SYSTEMCRAFT_EVIDENCE=1 npm run test:browser -- tests/voxel.spec.ts tests/network.spec.ts tests/adventure.spec.ts --project=chromium --workers=1
 ```
 
+```sup gng```
+
 The last command uses a graphical Linux session and Chromium hardware rendering to capture screenshots and measure frame timing. See [build status](STATUS.md), [Phase 04 field guide](docs/PHASE_04.md) and [changelog](docs/CHANGELOG.md).
