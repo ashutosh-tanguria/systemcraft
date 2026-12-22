@@ -1,0 +1,38 @@
+#sc-panel:has(.net-desk){width:min(900px,calc(100% - 28px))}
+.net-desk{--net-dark:#17272c;--net-mint:#a9cfaa;--net-amber:#e8c190;color:#eee0c5}
+.net-intro{display:flex;justify-content:space-between;align-items:start;gap:10px;border-bottom:1px solid #596b62;padding-bottom:11px}
+.net-intro h3{font-size:clamp(25px,4vw,39px)!important;color:#f0d3a4!important;margin:0!important}
+.net-intro p,.net-caption{color:#b2c1b3;font-size:13px;line-height:1.55;margin:4px 0}
+.net-marker{color:var(--net-mint);padding:6px 9px;background:#1c302c;white-space:nowrap;font-size:12px;border:1px solid #47655a}
+.net-marker i{display:inline-block;width:7px;height:7px;background:#a8ce99;margin-right:6px}
+.net-tabs,.net-controls{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 13px}
+#sc-panel .net-desk button[aria-pressed=true]{border-color:#cb9e74;background:#475949;color:#f6d5a4}
+.net-desk p{max-width:70ch;line-height:1.5}
+.net-desk h4,.net-desk h5{margin:0 0 8px;text-transform:uppercase;letter-spacing:.1em;color:var(--net-amber);font:20px Barlow,sans-serif}
+.net-desk h5{font-size:16px;margin:13px 0 5px}
+.net-message:not(:empty){padding:9px 12px;margin:0 0 12px;border-left:3px solid #b58a64;background:#35413a;color:#f3d6a7}
+.net-columns{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:17px}
+.net-columns>section{min-width:0;border:1px solid #4e6258;background:#222f33;padding:14px}
+.net-contracts{grid-template-columns:minmax(160px,.62fr) minmax(0,1.38fr)}
+.net-contracts section:first-child{display:flex;flex-direction:column;align-items:stretch;gap:5px}
+.net-contracts section:first-child button{text-align:left}
+.net-contracts section:first-child button span{float:right;color:#bad7a7}
+.net-config{margin-top:12px;grid-template-columns:1fr;gap:7px!important}
+.net-config label input,.net-config select{width:min(48%,158px)}
+.net-inline{display:flex!important;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}
+.net-inline input{width:min(150px,38vw)}
+.net-metrics{margin:0 0 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:6px}
+.net-metrics div{border:1px solid #4a5c54;background:var(--net-dark);padding:6px 9px}
+.net-metrics dt{color:#b6c4ad;font-size:12px;line-height:1.15}
+.net-metrics dd{margin:3px 0 0;color:#f2d7b0;font-weight:800;font-variant-numeric:tabular-nums}
+.net-patch ul,.net-list{list-style:none;margin:0 0 9px;padding:0}
+.net-patch li,.net-list li{display:flex;gap:6px;align-items:center;justify-content:space-between;border-top:1px solid #4d6057;padding:6px 0;font-size:13px}
+.net-patch small,.net-map small{display:block}
+.net-table,.net-map{width:100%;border-collapse:collapse;text-align:left;font-size:13px}
+.net-map th,.net-map td{padding:6px;border-bottom:1px solid #4d6057;vertical-align:top}
+.net-details{margin:8px 0 12px;border-left:2px solid #6e8569;padding-left:8px}
+.net-details summary{cursor:pointer;color:#c9d9b5}
+.net-details p{margin:6px 0}
+.net-goal{background:#293c34;border-left:3px solid #91b08b;padding:8px 11px;color:#e2e5ba}
+[data-net-trial]{margin-top:12px}
+@media(max-width:620px){.net-columns{grid-template-columns:1fr;gap:8px}.net-columns>section{padding:10px}.net-intro{align-items:center}.net-marker{white-space:normal}}

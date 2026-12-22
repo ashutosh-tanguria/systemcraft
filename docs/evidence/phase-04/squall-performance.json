@@ -1,0 +1,17 @@
+{
+  "samples": 160,
+  "p50": 16.700000000000273,
+  "p95": 20.099999999999454,
+  "max": 36.69999999999982,
+  "canvas": [
+    1075,
+    604
+  ],
+  "viewport": [
+    1280,
+    720
+  ],
+  "renderer": "ANGLE (Intel, Mesa Intel(R) UHD Graphics (TGL GT2), OpenGL ES 3.2)",
+  "calls": 42,
+  "triangles": 45456
+}

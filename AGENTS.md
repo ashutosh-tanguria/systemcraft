@@ -1,0 +1,12 @@
+# Repository instructions
+- Read STATUS.md and the active phase prompt before editing. Read relevant specs rather than loading the entire repository repeatedly.
+- Build an actual game; no static mockups, placeholder buttons, fake metrics or pretend multiplayer.
+- Keep TypeScript strict, shared schemas versioned, deterministic engine independent of UI. Separate rendering, simulation, persistence and transport.
+- Use compatible pinned dependencies and lockfile. Verify APIs against official docs. Avoid unnecessary rewrites and repetitive full-file output.
+- Local development must work without paid APIs, accounts, telemetry or cloud keys. Keep all assets local for offline release.
+- Prefer small diffs, original procedural assets, readable code and reusable tests. No copied game assets or proprietary problem statements.
+- Do not run untrusted code in the application origin, Node server, or host shell. Follow the execution security gates. Never expose secrets or collect voice/video without consent.
+- Keep laptop resource usage modest: 2 build/test workers by default; no emulators or full compiler rebuilds unless needed.
+- Test actual browser flows and record measured results. Mark untested hardware/network cases honestly.
+- Update STATUS.md with completed acceptance IDs, actual commands/results, known issues, next steps, and changed files. Never overwrite user changes or push remotely without permission.
+- Stop at an unsafe or blocked gate; leave a working build. Do not claim future phases complete.

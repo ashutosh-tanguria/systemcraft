@@ -1,0 +1,15 @@
+{
+  "milestonesMilliseconds": {
+    "wood": 5557,
+    "planks": 5813,
+    "copper": 20846,
+    "relay": 33495,
+    "repair": 35596
+  },
+  "relayJourneyFrames": {
+    "samples": 160,
+    "p50": 16.69999999999709,
+    "p95": 16.700000000000728,
+    "max": 16.799999999999272
+  }
+}

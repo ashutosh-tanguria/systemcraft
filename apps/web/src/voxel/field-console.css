@@ -1,0 +1,62 @@
+#sc-panel:has(.field-desk){width:min(1010px,calc(100% - 28px))}
+.field-desk{--field-ink:#111e24;--field-line:#425953;--field-text:#f3e8cf;--field-green:#a1d9aa;--field-copper:#edac79}
+.field-intro{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:12px}
+#sc-body .field-intro h3{color:var(--field-text);font-size:clamp(25px,4vw,39px);margin:2px 0 8px}
+#sc-body .field-intro p{margin:0 0 7px}
+.field-intro>div{max-width:65ch}
+.field-topic,.field-bar{color:var(--field-copper);font-size:12px;text-transform:uppercase;font-weight:800;letter-spacing:.12em}
+.field-ticket{flex:0 0 min(28%,220px);padding:9px 12px;border-left:3px solid #a77453;background:#293b3d;color:#f4bd86;font-weight:800}
+.field-ticket small{display:block;margin-top:5px;font-weight:600}
+#sc-panel .field-ticket button{margin-top:8px;min-height:28px;font-size:12px;padding:4px 8px}
+.field-columns{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px}
+.field-columns>section{min-width:0;background:#17272e;border:1px solid var(--field-line);padding:10px}
+.field-columns>section:first-child{border-top:3px solid #a97852}
+.field-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;min-height:36px}
+#sc-panel .field-bar button,#sc-panel .field-orders button,#sc-panel .field-replay button{min-height:32px;padding:5px 8px;font-size:12px}
+.field-editor{position:relative;isolation:isolate;height:clamp(155px,26vh,300px);background:var(--field-ink);border:1px solid #4c6560}
+.field-editor:focus-within{outline:2px solid #ddb079;outline-offset:1px}
+.field-editor pre,.field-editor textarea{position:absolute;inset:0;box-sizing:border-box;width:100%;height:100%;margin:0;padding:10px 12px;border:0;white-space:pre;
+  font:13px/1.62 'DejaVu Sans Mono',Consolas,monospace;tab-size:2;letter-spacing:0;overflow:auto}
+.field-editor pre{color:#f1e4cc;pointer-events:none;scrollbar-width:none}
+.field-editor textarea{background:transparent;color:transparent;caret-color:#f1e4cc;resize:none;outline:0;scrollbar-width:none}
+.field-editor textarea::selection{background:#e8b48455;color:transparent}
+.field-line{display:block;min-width:max-content;min-height:1.62em}
+.field-line b{font-weight:400}
+.field-line.current{background:#355344;box-shadow:-4px 0 #8cc39a}
+.field-comment{color:#9ba99d}
+.field-keyword{color:#efaf83}
+.field-number{color:#9cd6ab}
+.field-tag{color:#9ad1dc}
+.field-actions{margin-top:9px}
+.field-status,.field-verdict,.field-contract{padding:8px 9px;margin:8px 0;font-size:13px;line-height:1.45;background:#22353a;color:#f2e4c7;overflow-wrap:anywhere}
+.field-status{border-left:2px solid #79a685}
+.field-verdict.pass{color:#c6edbf;border-left:2px solid #91cb94}
+.field-verdict.fail{color:#ffd1b5;border-left:2px solid #e1a17d}
+.field-grid{display:grid;grid-template-columns:repeat(var(--grid),minmax(36px,1fr));gap:3px;max-width:340px;margin:0 auto 9px}
+.field-grid span,.field-values span{display:grid;text-align:center;padding:4px 3px;background:#253e41;color:#f1e2c5;border:1px solid #53665d}
+.field-grid span.blocked{background:#17252b;color:#aeb7a8;border-color:#33453f}
+.field-grid span.visited{background:#355d51}
+.field-grid span.routed,.field-grid span.active,.field-values span.active{background:#6c513f;border-color:#ffc592;color:#fff0d4}
+.field-values{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px}
+.field-values span{min-width:34px}
+.field-help{border-top:1px solid var(--field-line);padding:6px 0;font-size:13px;line-height:1.5}
+.field-help summary{cursor:pointer;color:#f0c99e;font-weight:700}
+#sc-body .field-help p{margin:6px 0;color:#e2dfca}
+.field-help code,.field-desk code{color:#bde1bf}
+.field-trace{margin-top:10px;padding-top:8px;border-top:1px solid var(--field-line)}
+.field-replay{display:grid;gap:5px}
+.field-replay input{flex:1;min-width:72px}
+.field-replay output{font:12px monospace;color:#cbe9cc}
+.field-bricks{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}
+#sc-panel .field-bricks button{border-left-color:#d39162;border-bottom:3px solid #182a2d}
+.field-orders{padding-left:24px;margin:7px 0}
+.field-orders li{padding:3px 0;color:#f2d4ae}
+.field-orders li.active{color:#c3f1c1}
+.field-orders li span{margin-left:6px}
+.field-history{margin:12px 0;font:12px/1.6 monospace;color:#c8dbca}
+.field-history ol{margin:0;padding-left:18px}
+.sc-site-list{display:grid;gap:6px}
+#sc-panel .sc-site-list button{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.sc-site-list button small{color:#b3cbb2}
+@media(max-width:670px){.field-intro,.field-columns{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}.field-ticket{max-width:none}}
+@media(forced-colors:active){.field-editor pre{display:none}.field-editor textarea{color:CanvasText}}

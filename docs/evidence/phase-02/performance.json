@@ -1,0 +1,26 @@
+{
+  "idle": {
+    "samples": 120,
+    "p50": 16.699999999999818,
+    "p95": 16.800000000000182,
+    "max": 16.800000000000182
+  },
+  "fpsHardware": "ANGLE (Intel, Mesa Intel(R) UHD Graphics (TGL GT2), OpenGL ES 3.2)",
+  "canvas": [
+    1075,
+    604
+  ],
+  "viewport": [
+    1280,
+    720
+  ],
+  "calls": 53,
+  "triangles": 37508,
+  "chunks": 37,
+  "walking": {
+    "samples": 100,
+    "p50": 17.900000000000546,
+    "p95": 20.199999999999818,
+    "max": 33.30000000000018
+  }
+}

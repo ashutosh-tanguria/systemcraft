@@ -1,0 +1,17 @@
+# Product and experience
+## Identity
+SystemCraft is an original engineering city, not a Minecraft clone. Warm industrial low-poly art, clean silhouettes, cream concrete, teal glass, copper pipes, green parks, daylight and night cycles. Avoid generic neon dashboards, excessive gradients, tiny text and excessive particles. Use original block geometry, iconography and optional synthesized sound. UI is diegetic where practical but always readable.
+## Core loop
+Explore → accept mission → build or program → run simulation → observe failure → debug → meet goal → unlock components/cosmetics → return to sandbox. Reward understanding, not grinding. Tutorial teaches movement, camera, building, editing, simulation controls and saving in under five minutes (test rather than assert).
+## Modes
+Solo campaign; unlimited creative sandbox; timed DSA arena; private multiplayer city; collaborative study room. No combat or monetization required. Offline solo must remain functional when networking fails.
+## World
+Central plaza with mission board; infrastructure district with build plots; algorithm arena with maze and factory boards; co-working cafe with desks, whiteboards and private rooms; later database, OS, network and AI labs. Use one small detailed map before expanding. Portals and signage make districts discoverable. Avatar customization with original geometry, keyboard/mouse movement, sprint, jump, camera sensitivity, accessible alternate controls, optional reduced motion. On low-end machines allow 2D editor/lab mode and disable expensive effects.
+## Infrastructure gameplay
+Place clients, routers, load balancers, compute nodes, databases, caches, queues and workers; connect ports; inspect live request flow. Run/pause/step/reset; adjust workload, service rate, capacity, cache hit assumptions and routing policy. Show latency percentiles, throughput, queue depth, dropped requests, error rate and fictional cost. Missions: overloaded API, flash sale, slow database, asynchronous processing, cache stampede, dependency outage. Explain simplifications; do not imply production sizing accuracy.
+## DSA gameplay
+Actual algorithms control bots, resource routing and factory puzzles. Include standalone interview-style editor and visual traces. Languages staged: constrained algorithm DSL first, Python/JS isolated runner later, C++ optional isolated judge. Never label DSL as C++. Original problems, examples, hints, explanations, complexity lessons, deterministic grading and progress history. Co-op challenges and races only after trusted scoring works.
+## Social
+Invite via private room code; avatars move together, text chat, proximity voice, optional private voice/video and screen sharing, collaborative editor, whiteboard, pair programming and mock interviews. Explicit permission and device choice, push-to-talk, mute, block, host kick, visible microphone/camera status, no recording by default. Calls should not transmit to unintended participants; room membership enforced. Public matchmaking deferred until moderation exists.
+## UX screens
+Home (continue/new world/DSA/join/settings), onboarding, 3D world HUD, build palette, node inspector, graph editor, mission panel, metrics overlay, code editor, test results and trace player, progress map, room lobby, call controls, settings, save manager, credits/licenses. Every button must work or be clearly marked unavailable. Show errors, loading, empty state, recovery and offline status. Provide keyboard access and contrast.

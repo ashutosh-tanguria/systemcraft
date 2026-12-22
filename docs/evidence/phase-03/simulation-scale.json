@@ -1,0 +1,36 @@
+{
+  "virtualSeconds": 60,
+  "batchMs": 50,
+  "results": [
+    {
+      "nodes": 8,
+      "rate": 16,
+      "wallMs": 44.91,
+      "generated": 962,
+      "completed": 954,
+      "failed": 0,
+      "maxEvents": 35,
+      "maxInFlight": 8
+    },
+    {
+      "nodes": 24,
+      "rate": 40,
+      "wallMs": 56.23,
+      "generated": 2402,
+      "completed": 2384,
+      "failed": 0,
+      "maxEvents": 85,
+      "maxInFlight": 18
+    },
+    {
+      "nodes": 48,
+      "rate": 64,
+      "wallMs": 125.38,
+      "generated": 3842,
+      "completed": 3812,
+      "failed": 0,
+      "maxEvents": 135,
+      "maxInFlight": 30
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "sourceRelease": "0.3.0",
+  "worldSaveVersion": 2,
+  "infrastructureVersion": 1,
+  "materialsAndTerrainPreserved": true,
+  "certifiedBfsPreserved": true,
+  "customBlock": 15
+}
